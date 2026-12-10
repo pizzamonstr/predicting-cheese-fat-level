@@ -15,6 +15,25 @@ were useful clues, but the model also relied on
 producer names, which may not carry over to cheeses
 from new producers.
 
+## Why It Matters
+
+Online shoppers often filter products before they
+browse. A customer looking for a lighter cheese might
+filter a cheese shop's catalogue to show only lower
+fat options. That filter is only as good as the
+product data behind it. If a listing is missing its
+fat level, the cheese is hidden from filtered
+searches. If the fat level is wrong, the filter
+misleads the customer, which matters most for someone
+choosing for dietary reasons.
+
+For the shop, this means the model could fill in most
+missing fat levels, but not perfectly. It still missed
+14 higher fat cheeses, which could show up in a lower
+fat filter. A safer use would be to suggest a fat
+level that staff confirm before it goes live, rather
+than publishing predictions directly.
+
 ## Repository Structure
 
 - `cheese_analysis.ipynb`: contains the full analysis,
